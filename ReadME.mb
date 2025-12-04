@@ -1,0 +1,3 @@
+to run the sbdl_main.py you need to define correth the date 
+
+to run he sbdl_pytest_test.py you need to run this command pytest test_pytest_sbdl.py -c NUL -v -s
